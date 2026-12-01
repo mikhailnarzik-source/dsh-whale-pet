@@ -22,7 +22,7 @@ const PACKAGE = JSON.parse(await readFile(new URL('../package.json', import.meta
 
 const PLUGIN = "dsh-plugin-whale-pet"
 const PACKAGE_NAME = PACKAGE.name
-const VERSION = "0.2.12"
+const VERSION = "0.2.13"
 const ROOT_SELECTOR = "[data-dsh-pet-page]"
 const ARCH = "root"
 const HAS_DETAIL = true
